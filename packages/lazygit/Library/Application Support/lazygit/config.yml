@@ -1,0 +1,4 @@
+# Render diffs with delta. Its colors live in ~/.gitconfig under [delta].
+git:
+  pagers:
+    - pager: delta --paging=never

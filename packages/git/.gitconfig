@@ -9,3 +9,13 @@
 	email = santiagozapatabohorquez@hotmail.com
 [core]
 	excludesfile = ~/.gitignore_global
+[delta]
+	# Syntax colors come from the terminal's 16-color palette, so diffs follow
+	# Ghostty's theme (Monokai Pro Spectrum). Line backgrounds are its red and
+	# green blended into its #222222 background: 15% for lines, 30% for changed words.
+	syntax-theme = ansi
+	dark = true
+	minus-style = syntax "#432b32"
+	minus-emph-style = syntax "#633542"
+	plus-style = syntax "#2f3d32"
+	plus-emph-style = syntax "#3d5943"

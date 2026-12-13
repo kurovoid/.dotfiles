@@ -25,7 +25,7 @@ Restart your terminal after the script finishes.
 | Package       | Config location            | What it configures                  |
 |---------------|----------------------------|-------------------------------------|
 | `zsh`         | `~/.zshrc`, `~/.zprofile`, `~/.p10k.zsh` | Shell, Oh My Zsh, Powerlevel10k |
-| `git`         | `~/.gitconfig`             | Git user, credential helpers        |
+| `git`         | `~/.gitconfig`             | Git user, credential helpers, delta diff colors |
 | `nvim`        | `~/.config/nvim/`          | LazyVim with custom plugins         |
 | `ghostty`     | `~/.config/ghostty/`       | Terminal theme, font, opacity       |
 | `btop`        | `~/.config/btop/`          | System monitor settings             |
@@ -33,6 +33,7 @@ Restart your terminal after the script finishes.
 | `claude`      | `~/.claude/settings.json`  | Claude Code plugins and settings    |
 | `markdownlint`| `~/.markdownlint-cli2.jsonc`| Markdown linter rules              |
 | `herdr`       | `~/.config/herdr/config.toml`| Agent multiplexer settings, keybindings |
+| `lazygit`     | `~/Library/Application Support/lazygit/config.yml` | Uses delta to render diffs |
 
 ## How stow works
 
@@ -126,6 +127,7 @@ Remove it from the `packages` array in `install.sh` and commit.
 | `~/.oh-my-zsh/`         | Managed by its own installer/updater |
 | `~/.infisical/`         | Credentials                         |
 | `~/.config/herdr/*` (except `config.toml`) | Socket, logs, and session state |
+| `~/Library/Application Support/lazygit/state.yml` | UI state, recent repos |
 
 ## Structure
 
@@ -140,7 +142,8 @@ Remove it from the `packages` array in `install.sh` and commit.
 │   ├── gh/
 │   ├── claude/
 │   ├── markdownlint/
-│   └── herdr/
+│   ├── herdr/
+│   └── lazygit/
 ├── Brewfile            # brew formulae, casks, and taps
 ├── install.sh          # bootstrap script
 └── README.md
