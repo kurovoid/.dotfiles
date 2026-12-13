@@ -103,9 +103,10 @@ echo "==> Stowing dotfiles..."
 packages=(zsh git nvim ghostty btop gh claude markdownlint herdr lazygit)
 
 # These apps keep runtime state next to their config file (herdr: socket,
-# logs, sessions; lazygit: state.yml). A real directory stops stow from
-# folding it into a symlink to the repo.
-mkdir -p "$HOME/.config/herdr" "$HOME/Library/Application Support/lazygit"
+# logs, sessions; lazygit: state.yml; claude: history, sessions, projects,
+# plugins). A real directory stops stow from folding it into a symlink to
+# the repo.
+mkdir -p "$HOME/.config/herdr" "$HOME/Library/Application Support/lazygit" "$HOME/.claude"
 
 for pkg in "${packages[@]}"; do
   echo "  -> $pkg"

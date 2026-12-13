@@ -1,2 +1,6 @@
 .DS_Store
 *.zwc
+
+# Claude Code runtime state, in case stow folds ~/.claude into the repo.
+# Only settings.json is tracked; force-add anything else (git add -f).
+.claude/
