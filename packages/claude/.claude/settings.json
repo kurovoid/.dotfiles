@@ -1,13 +1,27 @@
 {
   "model": "opus",
   "enabledPlugins": {
-    "humanizer@humanizer": true
+    "humanizer@humanizer": true,
+    "mattpocock-skills@claude-plugins-official": true,
+    "cloudflare@cloudflare": true
   },
   "extraKnownMarketplaces": {
     "humanizer": {
       "source": {
         "source": "github",
         "repo": "blader/humanizer"
+      }
+    },
+    "hashicorp": {
+      "source": {
+        "source": "github",
+        "repo": "hashicorp/agent-skills"
+      }
+    },
+    "cloudflare": {
+      "source": {
+        "source": "github",
+        "repo": "cloudflare/skills"
       }
     }
   },
