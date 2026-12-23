@@ -134,3 +134,11 @@ esac
 
 # GitHub Packages token for @lunovalab npm packages (uses gh CLI auth)
 export GITHUB_TOKEN=$(GITHUB_TOKEN= gh auth token 2>/dev/null)
+
+# Bitwarden CLI: unlock the vault for this terminal only. Run `bw lock` when done.
+# Never save BW_SESSION in this file: it decrypts the whole vault.
+bwu() {
+  local key
+  key="$(bw unlock --raw)" || return
+  export BW_SESSION="$key"
+}

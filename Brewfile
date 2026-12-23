@@ -3,6 +3,7 @@ tap "hashicorp/tap"
 tap "productdevbook/tap"
 
 # CLI tools
+brew "bitwarden-cli"
 brew "btop"
 brew "cloudflared"
 brew "fd"
