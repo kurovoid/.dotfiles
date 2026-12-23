@@ -115,6 +115,13 @@ defaults write com.apple.screensaver askForPassword -int 1
 defaults write com.apple.screensaver askForPasswordDelay -int 0
 
 # ──────────────────────────────────────────────
+# Power
+# ──────────────────────────────────────────────
+# Don't sleep when the lid is closed (also blocks idle sleep; the display still sleeps)
+# Undo with: sudo pmset -a disablesleep 0
+sudo pmset -a disablesleep 1
+
+# ──────────────────────────────────────────────
 # Apply changes
 # ──────────────────────────────────────────────
 killall Finder 2>/dev/null
