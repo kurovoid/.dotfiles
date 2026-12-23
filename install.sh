@@ -106,7 +106,7 @@ packages=(zsh git nvim ghostty btop gh claude markdownlint herdr lazygit)
 # logs, sessions; lazygit: state.yml; claude: history, sessions, projects,
 # plugins). A real directory stops stow from folding it into a symlink to
 # the repo.
-mkdir -p "$HOME/.config/herdr" "$HOME/Library/Application Support/lazygit" "$HOME/.claude"
+mkdir -p "$HOME/.config/herdr" "$HOME/Library/Application Support/lazygit" "$HOME/.claude/skills"
 
 for pkg in "${packages[@]}"; do
   echo "  -> $pkg"
