@@ -47,5 +47,10 @@
     }
   },
   "tui": "fullscreen",
-  "theme": "dark"
+  "theme": "dark",
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  }
 }
